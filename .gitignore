@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment（忽略整个虚拟环境目录）
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documents
+*.docx
+*.doc
+*.pdf
+*.txt
+~$*.docx
+
+# Logs
+*.log
+
+# Environment
+.env
